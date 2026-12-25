@@ -1,14 +1,244 @@
 <!DOCTYPE html>
 <html lang="ru">
   <head>
-    <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
     <title>Такт-кофе</title>
-    <link
-      rel="stylesheet"
-      href="./css/pages/main.css" />
+    <link rel="icon" href="./assets/images/logo.png" type="image/png">
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/variables.css">
+    <link rel="stylesheet" href="./css/fonts.css">
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/footer.css">
+    <link rel="stylesheet" href="./css/components/button.css">
+    <link rel="stylesheet" href="./css/components/card.css">
+    <link rel="stylesheet" href="./css/components/accordion.css">
+    <link rel="stylesheet" href="./css/pages/main.css">
+    <script src="./js/components/header.js" defer></script>
+    <script src="./js/components/accordion.js" defer></script>
   </head>
-  <body></body>
+  <body class="page">
+    <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+    <header class="header container">
+      <a class="header__logo" href="./index.html" aria-label="Такт-кофе — главная">
+        <img class="header__logo-image" src="./assets/images/logo.png" alt="" width="38" height="38">
+      </a>
+      <button class="header__toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-navigation">
+        <span class="header__toggle-line" aria-hidden="true"></span>
+        <span class="header__toggle-line" aria-hidden="true"></span>
+        <span class="header__toggle-line" aria-hidden="true"></span>
+      </button>
+      <nav class="header__nav" id="main-navigation" aria-label="Главная навигация">
+        <ul class="header__list">
+          <li class="header__item header__item--mobile">
+            <a class="header__link header__link--current" href="./index.html" aria-current="page">Главная</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="./menu.html">Меню</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="./promotions.html">Акции</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="./contacts.html">Контакты</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="page__main container" id="main-content">
+      <section class="hero section" aria-labelledby="hero-title">
+        <div class="hero__content">
+          <h1 class="heading heading--level-1" id="hero-title">Такт-кофе</h1>
+          <h2 class="heading heading--level-2 hero__subtitle">Экстракция<br>под метроном.</h2>
+          <a class="button hero__button" href="./menu.html">Выбрать напиток</a>
+        </div>
+        <img class="hero__image" src="./assets/images/hero.png" alt="Чертёж кофейных зёрен, шестерёнок и чашки кофе">
+      </section>
+      <section class="section benefits" aria-labelledby="benefits-title">
+        <h2 class="heading heading--level-2" id="benefits-title">Почему к нам</h2>
+        <div class="benefits__grid">
+          <article class="benefit">
+            <img class="benefit__image" src="./assets/images/benefit-stability.png" alt="" width="728" height="128">
+            <div class="benefit__content">
+              <h3 class="heading heading--level-3 benefit__title">Спецификация стабильности</h3>
+              <p>Калибруем помол и рецепты дважды в день.</p>
+            </div>
+          </article>
+          <article class="benefit">
+            <img class="benefit__image" src="./assets/images/benefit-roast.png" alt="" width="728" height="128">
+            <div class="benefit__content">
+              <h3 class="heading heading--level-3 benefit__title">Малые партии обжарки</h3>
+              <p>Обновляем зёрна еженедельно, ведём профили и даты. Без «усталого» кофе.</p>
+            </div>
+          </article>
+          <article class="benefit">
+            <img class="benefit__image" src="./assets/images/benefit-speed.png" alt="" width="728" height="128">
+            <div class="benefit__content">
+              <h3 class="heading heading--level-3 benefit__title">Темп обслуживания</h3>
+              <p>Утренний поток отрабатываем по регламенту. Средняя выдача — до 5 минут, чек-лист на баре.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="hits-title">
+        <h2 class="heading heading--level-2" id="hits-title">Хиты недели</h2>
+        <div class="card-grid card-grid--hits">
+          <article class="card card--hit">
+            <div class="card__media">
+              <img class="card__image card__image--cappuccino" src="./assets/images/cappuccino.png" alt="Капучино" width="582" height="480">
+            </div>
+            <div class="card__body">
+              <h3 class="heading heading--level-3 card__title">Капучино</h3>
+              <p class="meta">S 200 мл · M 300 · L 400</p>
+            </div>
+            <ul class="card__specs" aria-label="Параметры приготовления">
+              <li class="card__spec">DOSE 18 g</li>
+              <li class="card__spec">YIELD 36 g</li>
+            </ul>
+          </article>
+          <article class="card card--hit">
+            <div class="card__media">
+              <img class="card__image card__image--flat-white" src="./assets/images/flat-white.png" alt="Флэт уайт" width="550" height="530">
+            </div>
+            <div class="card__body">
+              <h3 class="heading heading--level-3 card__title">Флэт уайт</h3>
+              <p class="meta">250 мл</p>
+            </div>
+            <ul class="card__specs" aria-label="Параметры приготовления">
+              <li class="card__spec">DOSE 18 g</li>
+              <li class="card__spec">YIELD 36 g</li>
+              <li class="card__spec">MICROFOAM</li>
+            </ul>
+          </article>
+          <article class="card card--hit">
+            <div class="card__media">
+              <img class="card__image card__image--filter" src="./assets/images/filter.png" alt="Фильтр" width="540" height="608">
+            </div>
+            <div class="card__body">
+              <h3 class="heading heading--level-3 card__title">Фильтр</h3>
+              <p class="meta">300 мл</p>
+            </div>
+            <ul class="card__specs" aria-label="Параметры приготовления">
+              <li class="card__spec">RATIO 1:16</li>
+              <li class="card__spec">TEMP 92 °C</li>
+              <li class="card__spec">BREW 2:30</li>
+            </ul>
+          </article>
+          <article class="card card--hit">
+            <div class="card__media">
+              <img class="card__image card__image--americano" src="./assets/images/americano.png" alt="Американо" width="482" height="556">
+            </div>
+            <div class="card__body">
+              <h3 class="heading heading--level-3 card__title">Американо</h3>
+              <p class="meta">S 200 мл · M 300 · L 400</p>
+            </div>
+            <ul class="card__specs" aria-label="Параметры приготовления">
+              <li class="card__spec">ESP 18 g</li>
+              <li class="card__spec">WATER 180–320 ml</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+      <section class="section about" aria-labelledby="about-title">
+        <div class="about__layout">
+          <div class="about__content">
+            <h2 class="heading heading--level-2" id="about-title">О нас</h2>
+            <p>Мы относимся к приготовлению как к инженерной задаче: измеряем, записываем, повторяем. В каждой карте напитка — доза, выход, температура и время. Журнал варок хранится рядом с гриндером, а профили обжарки — на стенде.</p>
+            <p>Нам важна прозрачность. Мы обжариваем малыми партиями, помечаем даты и не держим кофе дольше срока. Меню короткое, а бариста объяснит любой шаг.<br>Если вы любите вариативность — подберём режим под ваш темп.</p>
+            <ul class="label-list label-list--two-columns">
+              <li class="label-list__item">SCA 82+</li>
+              <li class="label-list__item">OPEN RECIPES</li>
+              <li class="label-list__item">BREW LOG</li>
+              <li class="label-list__item">SMALL BATCH</li>
+            </ul>
+          </div>
+          <figure class="about__illustration">
+            <img class="about__image" src="./assets/images/about.png" alt="Схема контроля качества: журнал, кофемолка, обжарка и чашка" width="854" height="558">
+          </figure>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="home-faq-title">
+        <h2 class="heading heading--level-2" id="home-faq-title">Ответы на вопросы</h2>
+        <div class="accordion">
+          <div class="accordion__item">
+            <h3 class="heading heading--level-3 accordion__heading">
+              <button class="accordion__button accordion__button--expanded" id="home-question-1" type="button" aria-expanded="true" aria-controls="home-answer-1">
+                Альтернативное молоко есть?
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel accordion__panel--open" id="home-answer-1" role="region" aria-labelledby="home-question-1" aria-hidden="false">
+              <p class="accordion__content">Овсяное +30 ₽, кокос/миндаль +40 ₽.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="heading heading--level-3 accordion__heading">
+              <button class="accordion__button accordion__button--expanded" id="home-question-2" type="button" aria-expanded="true" aria-controls="home-answer-2">
+                Можно с собакой?
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel accordion__panel--open" id="home-answer-2" role="region" aria-labelledby="home-question-2" aria-hidden="false">
+              <p class="accordion__content">Да, вода и миска у стойки.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="heading heading--level-3 accordion__heading">
+              <button class="accordion__button accordion__button--expanded" id="home-question-3" type="button" aria-expanded="true" aria-controls="home-answer-3">
+                Работа с ноутбуком?
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel accordion__panel--open" id="home-answer-3" role="region" aria-labelledby="home-question-3" aria-hidden="false">
+              <p class="accordion__content">Да, розетки у стены, Wi-Fi открыт.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="heading heading--level-3 accordion__heading">
+              <button class="accordion__button accordion__button--expanded" id="home-question-4" type="button" aria-expanded="true" aria-controls="home-answer-4">
+                Громко ли у нас?
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel accordion__panel--open" id="home-answer-4" role="region" aria-labelledby="home-question-4" aria-hidden="false">
+              <p class="accordion__content">С 8:00 до 11:00 тише, после — город в темпе.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="heading heading--level-3 accordion__heading">
+              <button class="accordion__button accordion__button--expanded" id="home-question-5" type="button" aria-expanded="true" aria-controls="home-answer-5">
+                Свой стакан?
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel accordion__panel--open" id="home-answer-5" role="region" aria-labelledby="home-question-5" aria-hidden="false">
+              <p class="accordion__content">−10 ₽ и спасибо планете.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="heading heading--level-3 accordion__heading">
+              <button class="accordion__button accordion__button--expanded" id="home-question-6" type="button" aria-expanded="true" aria-controls="home-answer-6">
+                Оплата?
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel accordion__panel--open" id="home-answer-6" role="region" aria-labelledby="home-question-6" aria-hidden="false">
+              <p class="accordion__content">Карта/QR/наличные.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer container">
+      <div class="footer__item">
+        <a class="footer__link" href="./contacts.html">Адреса/часы</a>
+      </div>
+      <div class="footer__item">
+        <a class="footer__link" href="./menu.html">Быстрые ссылки</a>
+      </div>
+      <p class="footer__item">© Такт-кофе</p>
+    </footer>
+  </body>
 </html>

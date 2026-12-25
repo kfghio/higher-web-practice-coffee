@@ -1,0 +1,123 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  color: var(--color-ink);
+  background: var(--color-surface);
+  font: 400 var(--body-size) / var(--body-line) var(--font-body);
+}
+
+.page__main {
+  flex: 1 0 auto;
+  min-width: 0;
+}
+
+.heading {
+  font-family: var(--font-display);
+  overflow-wrap: break-word;
+}
+
+.heading--level-1 {
+  font-size: var(--h1-size);
+  line-height: var(--h1-line);
+  font-weight: 800;
+}
+
+.heading--level-2 {
+  font-size: var(--h2-size);
+  line-height: var(--h2-line);
+  font-weight: 700;
+}
+
+.heading--level-3 {
+  font-size: var(--h3-size);
+  line-height: var(--h3-line);
+  font-weight: 700;
+}
+
+.page :any-link,
+.page :where(.header__toggle, .menu__filter, .accordion__button, .carousel__arrow) {
+  transition: color var(--transition), background-color var(--transition),
+    border-color var(--transition), opacity var(--transition);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-cobalt);
+  outline-offset: 3px;
+}
+
+.container {
+  width: calc(100% - 32px);
+  max-width: var(--content-width);
+  margin-inline: auto;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--section-gap);
+  padding-block: var(--section-padding);
+}
+
+.page-title {
+  margin-bottom: var(--section-gap);
+}
+
+.meta {
+  font: 400 var(--meta-size) / var(--meta-line) var(--font-mono);
+}
+
+.label-list {
+  display: flex;
+  flex-wrap: wrap;
+  border: 1px solid var(--color-line);
+  font: 500 var(--label-size) / var(--label-line) var(--font-mono);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.label-list__item {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 8px 6px;
+  text-align: center;
+  border: 1px solid var(--color-line);
+  margin: -0.5px;
+}
+
+.label-list--two-columns .label-list__item {
+  flex-basis: 50%;
+}
+
+.skip-link {
+  position: absolute;
+  z-index: 10;
+  top: 8px;
+  left: 8px;
+  padding: 12px;
+  color: var(--color-surface);
+  background: var(--color-cobalt);
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+@media (min-width: 704px) {
+  .label-list--two-columns .label-list__item {
+    flex-basis: auto;
+  }
+}
+
+@media (max-width: 359px) {
+  .heading--level-1 {
+    font-size: 32px;
+    line-height: 36px;
+  }
+
+  .heading--level-3 {
+    font-size: 24px;
+    line-height: 28px;
+  }
+}

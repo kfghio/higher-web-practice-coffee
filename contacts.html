@@ -1,14 +1,172 @@
 <!DOCTYPE html>
 <html lang="ru">
   <head>
-    <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
     <title>Контакты</title>
-    <link
-      rel="stylesheet"
-      href="./css/pages/contacts.css" />
+    <link rel="icon" href="./assets/images/logo.png" type="image/png">
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/variables.css">
+    <link rel="stylesheet" href="./css/fonts.css">
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/footer.css">
+    <link rel="stylesheet" href="./css/components/button.css">
+    <link rel="stylesheet" href="./css/components/accordion.css">
+    <link rel="stylesheet" href="./css/pages/contacts.css">
+    <script src="./js/components/header.js" defer></script>
+    <script src="./js/components/accordion.js" defer></script>
   </head>
-  <body></body>
+  <body class="page">
+    <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+    <header class="header container">
+      <a class="header__logo" href="./index.html" aria-label="Такт-кофе — главная">
+        <img class="header__logo-image" src="./assets/images/logo.png" alt="" width="38" height="38">
+      </a>
+      <button class="header__toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-navigation">
+        <span class="header__toggle-line" aria-hidden="true"></span>
+        <span class="header__toggle-line" aria-hidden="true"></span>
+        <span class="header__toggle-line" aria-hidden="true"></span>
+      </button>
+      <nav class="header__nav" id="main-navigation" aria-label="Главная навигация">
+        <ul class="header__list">
+          <li class="header__item header__item--mobile">
+            <a class="header__link" href="./index.html">Главная</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="./menu.html">Меню</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="./promotions.html">Акции</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link header__link--current" href="./contacts.html" aria-current="page">Контакты</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="page__main container contacts" id="main-content">
+      <section class="section" aria-labelledby="contacts-title">
+        <h1 class="heading heading--level-1" id="contacts-title">Контакты</h1>
+        <div class="contacts__layout">
+          <figure class="contacts__map">
+            <img class="contacts__map-image" src="./assets/images/map.png" alt="Картинка-плейсхолдер: условная схема пути к кофейне от метро" width="565" height="417">
+          </figure>
+          <div class="contacts__details">
+            <section class="contacts__group" aria-labelledby="address-title">
+              <h2 class="heading heading--level-2 contacts__group-title" id="address-title">Адрес</h2>
+              <address>ул. Примерная, 12 (вход со двора)</address>
+              <div class="contacts__labels">
+                <ul class="label-list label-list--two-columns">
+                  <li class="label-list__item">METRO 5 MIN</li>
+                  <li class="label-list__item">BIKE RACK</li>
+                  <li class="label-list__item">PETS OK</li>
+                  <li class="label-list__item">SMALL BATCH</li>
+                </ul>
+              </div>
+            </section>
+            <section class="contacts__group" aria-labelledby="hours-title">
+              <h2 class="heading heading--level-2 contacts__group-title" id="hours-title">Часы работы</h2>
+              <p>Будни 08:00–21:00 · Выходные 09:00–21:00</p>
+              <div class="contacts__labels">
+                <ul class="label-list label-list--two-columns">
+                  <li class="label-list__item">PEAK 8–11</li>
+                  <li class="label-list__item">ROAST DAY — ЧТ</li>
+                </ul>
+              </div>
+            </section>
+            <section class="contacts__group" aria-labelledby="connection-title">
+              <h2 class="heading heading--level-2 contacts__group-title" id="connection-title">Связь</h2>
+              <a class="contacts__phone" href="tel:+79991234567">+7 999 123-45-67</a>
+              <div class="contacts__actions">
+                <a class="button" href="tel:+79991234567">Позвонить</a>
+                <a class="button button--outline" href="https://yandex.com/maps/-/CXtZqOKu" target="_blank" rel="noopener noreferrer">Открыть в картах</a>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="contacts-faq-title">
+        <h2 class="heading heading--level-2" id="contacts-faq-title">Ответы на вопросы</h2>
+        <div class="accordion">
+          <div class="accordion__item">
+            <h3 class="heading heading--level-3 accordion__heading">
+              <button class="accordion__button accordion__button--expanded" id="contacts-question-1" type="button" aria-expanded="true" aria-controls="contacts-answer-1">
+                Альтернативное молоко есть?
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel accordion__panel--open" id="contacts-answer-1" role="region" aria-labelledby="contacts-question-1" aria-hidden="false">
+              <p class="accordion__content">Овсяное +30 ₽, кокос/миндаль +40 ₽.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="heading heading--level-3 accordion__heading">
+              <button class="accordion__button accordion__button--expanded" id="contacts-question-2" type="button" aria-expanded="true" aria-controls="contacts-answer-2">
+                Можно с собакой?
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel accordion__panel--open" id="contacts-answer-2" role="region" aria-labelledby="contacts-question-2" aria-hidden="false">
+              <p class="accordion__content">Да, вода и миска у стойки.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="heading heading--level-3 accordion__heading">
+              <button class="accordion__button accordion__button--expanded" id="contacts-question-3" type="button" aria-expanded="true" aria-controls="contacts-answer-3">
+                Работа с ноутбуком?
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel accordion__panel--open" id="contacts-answer-3" role="region" aria-labelledby="contacts-question-3" aria-hidden="false">
+              <p class="accordion__content">Да, розетки у стены, Wi-Fi открыт.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="heading heading--level-3 accordion__heading">
+              <button class="accordion__button accordion__button--expanded" id="contacts-question-4" type="button" aria-expanded="true" aria-controls="contacts-answer-4">
+                Громко ли у нас?
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel accordion__panel--open" id="contacts-answer-4" role="region" aria-labelledby="contacts-question-4" aria-hidden="false">
+              <p class="accordion__content">С 8:00 до 11:00 тише, после — город в темпе.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="heading heading--level-3 accordion__heading">
+              <button class="accordion__button accordion__button--expanded" id="contacts-question-5" type="button" aria-expanded="true" aria-controls="contacts-answer-5">
+                Свой стакан?
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel accordion__panel--open" id="contacts-answer-5" role="region" aria-labelledby="contacts-question-5" aria-hidden="false">
+              <p class="accordion__content">−10 ₽ и спасибо планете.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="heading heading--level-3 accordion__heading">
+              <button class="accordion__button accordion__button--expanded" id="contacts-question-6" type="button" aria-expanded="true" aria-controls="contacts-answer-6">
+                Оплата?
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel accordion__panel--open" id="contacts-answer-6" role="region" aria-labelledby="contacts-question-6" aria-hidden="false">
+              <p class="accordion__content">Карта/QR/наличные.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer container">
+      <div class="footer__item">
+        <a class="footer__link" href="./contacts.html">Адреса/часы</a>
+      </div>
+      <div class="footer__item">
+        <a class="footer__link" href="./menu.html">Быстрые ссылки</a>
+      </div>
+      <p class="footer__item">© Такт-кофе</p>
+    </footer>
+  </body>
 </html>

@@ -1,0 +1,137 @@
+.card-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--gap);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border: var(--border-width) solid var(--color-cobalt);
+  background-color: var(--color-surface);
+}
+
+.card__media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 354px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.card__image {
+  flex-shrink: 1;
+  min-width: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.card__body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 16px;
+}
+
+.card__title {
+  overflow-wrap: anywhere;
+}
+
+.card__price {
+  padding: 11px 16px;
+  border-top: 1px solid var(--color-line);
+  font: 400 var(--meta-size) / var(--meta-line) var(--font-mono);
+}
+
+.card__specs {
+  display: flex;
+  border-top: 1px solid var(--color-line);
+  font: 400 var(--label-size) / var(--label-line) var(--font-mono);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.card__spec {
+  flex: 1 1 0;
+  min-width: 0;
+  display: grid;
+  place-items: center;
+  padding: 12px 3px;
+  overflow-wrap: anywhere;
+}
+
+.card__spec + .card__spec {
+  border-left: 1px solid var(--color-line);
+}
+
+.card--hit .card__media {
+  height: 295px;
+}
+
+@media (max-width: 703px) {
+  .card--hit .card__title {
+    font-size: var(--h3-size);
+    line-height: var(--h3-line);
+  }
+
+  .card__title {
+    font-size: 24px;
+    line-height: 28px;
+  }
+}
+
+@media (max-width: 359px) {
+  .card__media {
+    height: 300px;
+  }
+
+  .card--hit .card__media {
+    height: 270px;
+  }
+}
+
+@media (min-width: 704px) {
+  .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1280px) {
+  .card-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .card-grid--hits {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .card--hit .card__body {
+    padding-inline: 12px;
+  }
+
+  .card--hit .card__specs {
+    font-size: 11px;
+    letter-spacing: 0;
+  }
+}
+
+.card__image--espresso { max-width: 310px; }
+.card__image--americano { max-width: 241px; }
+.card__image--cappuccino { max-width: 291px; }
+.card__image--flat-white { max-width: 275px; }
+.card__image--filter { max-width: 270px; }
+.card__image--v60 { max-width: 312px; }
+.card__image--espresso-tonic { max-width: 306px; }
+.card__image--raf { max-width: 275px; }
+.card__image--cold-brew { max-width: 182px; }
+.card__image--matcha { max-width: 227px; }
+
+.card--hit .card__image--cappuccino { max-width: 218px; }
+.card--hit .card__image--flat-white { max-width: 237px; }
+.card--hit .card__image--filter { max-width: 198px; }
+.card--hit .card__image--americano { max-width: 169px; }

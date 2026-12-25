@@ -1,14 +1,95 @@
 <!DOCTYPE html>
 <html lang="ru">
   <head>
-    <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
     <title>Акции</title>
-    <link
-      rel="stylesheet"
-      href="./css/pages/promotions.css" />
+    <link rel="icon" href="./assets/images/logo.png" type="image/png">
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/variables.css">
+    <link rel="stylesheet" href="./css/fonts.css">
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/footer.css">
+    <link rel="stylesheet" href="./css/components/carousel.css">
+    <link rel="stylesheet" href="./css/pages/promotions.css">
+    <script src="./js/components/header.js" defer></script>
+    <script src="./js/components/carousel.js" defer></script>
   </head>
-  <body></body>
+  <body class="page">
+    <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+    <header class="header container">
+      <a class="header__logo" href="./index.html" aria-label="Такт-кофе — главная">
+        <img class="header__logo-image" src="./assets/images/logo.png" alt="" width="38" height="38">
+      </a>
+      <button class="header__toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-navigation">
+        <span class="header__toggle-line" aria-hidden="true"></span>
+        <span class="header__toggle-line" aria-hidden="true"></span>
+        <span class="header__toggle-line" aria-hidden="true"></span>
+      </button>
+      <nav class="header__nav" id="main-navigation" aria-label="Главная навигация">
+        <ul class="header__list">
+          <li class="header__item header__item--mobile">
+            <a class="header__link" href="./index.html">Главная</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="./menu.html">Меню</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link header__link--current" href="./promotions.html" aria-current="page">Акции</a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="./contacts.html">Контакты</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="page__main container promotions" id="main-content">
+      <h1 class="heading heading--level-1 page-title" id="promotions-title">Акции</h1>
+      <section class="carousel" aria-label="Акции кофейни" aria-roledescription="карусель">
+        <button class="carousel__arrow carousel__arrow--prev" type="button" aria-label="Назад" aria-controls="promo-slides"></button>
+        <div class="carousel__frame">
+          <div class="carousel__slides" id="promo-slides" aria-live="polite" aria-atomic="true">
+            <article class="carousel__slide" id="promo-morning" role="group" aria-roledescription="слайд" aria-label="1 из 3">
+              <img class="carousel__image" src="./assets/images/promo-morning.png" alt="Чашка кофе и секундомер">
+              <div class="carousel__content">
+                <h2 class="heading heading--level-2 carousel__title">Утренний темп −20%</h2>
+                <p>по будням 8:00–11:00 на эспрессо-бар.</p>
+              </div>
+            </article>
+            <article class="carousel__slide" id="promo-cherry" role="group" aria-roledescription="слайд" aria-label="2 из 3" hidden>
+              <img class="carousel__image" src="./assets/images/promo-cherry.png" alt="Два стакана холодного кофе">
+              <div class="carousel__content">
+                <h2 class="heading heading--level-2 carousel__title">Колдбрю «Вишня» 2-за-1</h2>
+                <p>по пятницам, до 17:00.</p>
+              </div>
+            </article>
+            <article class="carousel__slide" id="promo-cup" role="group" aria-roledescription="слайд" aria-label="3 из 3" hidden>
+              <img class="carousel__image" src="./assets/images/promo-cup.png" alt="Многоразовый стакан и чашка">
+              <div class="carousel__content">
+                <h2 class="heading heading--level-2 carousel__title">Свой стакан −10 ₽</h2>
+                <p>каждый день.</p>
+              </div>
+            </article>
+          </div>
+          <div class="carousel__indicators" role="group" aria-label="Выбор акции">
+            <button class="carousel__indicator carousel__indicator--current" type="button" aria-label="Акция 1: Утренний темп −20%" aria-controls="promo-morning" aria-current="true"></button>
+            <button class="carousel__indicator" type="button" aria-label="Акция 2: Колдбрю «Вишня» 2-за-1" aria-controls="promo-cherry" aria-current="false"></button>
+            <button class="carousel__indicator" type="button" aria-label="Акция 3: Свой стакан −10 ₽" aria-controls="promo-cup" aria-current="false"></button>
+          </div>
+        </div>
+        <button class="carousel__arrow carousel__arrow--next" type="button" aria-label="Вперёд" aria-controls="promo-slides"></button>
+      </section>
+    </main>
+    <footer class="footer container">
+      <div class="footer__item">
+        <a class="footer__link" href="./contacts.html">Адреса/часы</a>
+      </div>
+      <div class="footer__item">
+        <a class="footer__link" href="./menu.html">Быстрые ссылки</a>
+      </div>
+      <p class="footer__item">© Такт-кофе</p>
+    </footer>
+  </body>
 </html>

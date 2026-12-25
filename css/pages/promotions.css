@@ -1,0 +1,4 @@
+.promotions {
+  flex: 0 0 auto;
+  padding-block: var(--section-padding);
+}
